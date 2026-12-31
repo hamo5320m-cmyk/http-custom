@@ -1,0 +1,13 @@
+// © Mohammed_Salem
+plugins{id 'com.android.application'}
+android{
+namespace 'com.mohamedsalem.httpcustom'
+compileSdk 34
+defaultConfig{
+applicationId "com.mohamedsalem.httpcustom"
+minSdk 24
+targetSdk 34
+versionCode 1
+versionName "1.0"
+}
+}
